@@ -1,4 +1,4 @@
-const CACHE="atlas-treino-v6";
+const CACHE="atlas-treino-v7";
 const ASSETS=["./","./index.html","./manifest.webmanifest","./icon.svg","./assets/abductor.webp","./assets/calf_stand.webp","./assets/chest_press.webp","./assets/curl.webp","./assets/extension.webp","./assets/facepull.webp","./assets/ham_curl.webp","./assets/hip_thrust.webp","./assets/incline_press.webp","./assets/kickback.webp","./assets/lateral.webp","./assets/legpress.webp","./assets/pulldown.webp","./assets/rdl.webp","./assets/reverse_fly.webp","./assets/row_chest.webp","./assets/row_low.webp","./assets/seated_calf.webp","./assets/shoulder_press.webp","./assets/stepup.webp","./assets/triceps_machine.webp","./assets/triceps_rope.webp"];
 self.addEventListener("install",event=>{
   event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(ASSETS)));
